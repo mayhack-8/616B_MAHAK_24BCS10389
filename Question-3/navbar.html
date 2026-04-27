@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #f2f2f2;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        .navbar a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+        }
+
+        #home-link {
+            color: white;
+            background-color: red;
+            padding: 5px 10px;
+        }
+
+        section {
+            height: 100vh;
+            padding-top: 60px; /* avoid overlap */
+            text-align: center;
+        }
+
+        #home { background: #ffe6e6; }
+        #about { background: #e6ffe6; }
+        #contact { background: #e6f0ff; }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a id="home-link" href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<section id="home">
+    <h1>Home Section</h1>
+</section>
+
+<section id="about">
+    <h1>About Section</h1>
+</section>
+
+<section id="contact">
+    <h1>Contact Section</h1>
+</section>
+
+</body>
+</html>
